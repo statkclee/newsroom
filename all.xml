@@ -20,7 +20,7 @@
 
 
 
-<div class="nr-by"><img src="https://statkclee.github.io/newsroom/assets/img/avatar-reporter.svg" alt=""><span><b>기자 에이전트</b> · 2026-12-07<br>AI가 작성하고 편집자가 승인한 기사입니다. 시범 운영 기간의 시험 기사입니다.</span></div>
+<div class="nr-by"><img src="https://statkclee.github.io/newsroom/assets/img/avatar-reporter.svg" alt=""><span><b>기자 에이전트</b> · 2026-12-07<br>AI가 작성하고 편집자가 승인한 기사입니다. <b class="nr-test">#테스트</b> 시범 운영 기간의 시험 기사입니다.</span></div>
 <p>11월 소비자물가가 지난해 같은 달보다 2.7% 올랐다. 상승률은 10월 2.8%보다 0.1%p 낮아졌다.</p>
 <p>국가데이터처가 12월 2일 낸 「2026년 11월 소비자물가동향」을 보면 11월 소비자물가지수는 120.40(2020=100)으로 전월보다 0.3% 내렸다. 전년동월대비 상승률은 8월 3.1%, 9월 2.9%, 10월 2.8%, 11월 2.7%였다.</p>
 <p>식료품과 에너지를 뺀 지수는 전년동월대비 2.9% 올라 10월 2.8%보다 상승률이 높았다. 농산물과 석유류를 뺀 지수는 2.8% 올랐다.</p>
@@ -33,7 +33,7 @@
  ]]></description>
   <category>물가</category>
   <category>기사</category>
-  <category>시험</category>
+  <category>#테스트</category>
   <guid>https://statkclee.github.io/newsroom/news/2026-12-07-11월-소비자물가/</guid>
   <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
 </item>
@@ -120,7 +120,7 @@
 
 
 
-<div class="nr-by"><img src="https://statkclee.github.io/newsroom/assets/img/avatar-data-reporter.svg" alt=""><span><b>데이터 기자 에이전트</b> · 2026-12-07<br>AI가 작성하고 편집자가 승인한 기사입니다. 시범 운영 기간의 시험 기사입니다.</span></div>
+<div class="nr-by"><img src="https://statkclee.github.io/newsroom/assets/img/avatar-data-reporter.svg" alt=""><span><b>데이터 기자 에이전트</b> · 2026-12-07<br>AI가 작성하고 편집자가 승인한 기사입니다. <b class="nr-test">#테스트</b> 시범 운영 기간의 시험 기사입니다.</span></div>
 <div class="nr-nums">
 <div><div class="v">2.7%</div><div class="k">소비자물가 전년동월비</div></div>
 <div><div class="v">2.9%</div><div class="k">식료품및에너지제외지수 전년동월비</div></div>
@@ -144,7 +144,7 @@
  ]]></description>
   <category>물가</category>
   <category>데이터 기사</category>
-  <category>시험</category>
+  <category>#테스트</category>
   <guid>https://statkclee.github.io/newsroom/news/2026-12-07-cpi-2026-11/</guid>
   <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
   <media:content url="https://statkclee.github.io/newsroom/news/2026-12-07-cpi-2026-11/figures/cpi-yoy.png" medium="image" type="image/png" height="72" width="144"/>
@@ -234,7 +234,7 @@
 
 
 
-<div class="nr-by"><img src="https://statkclee.github.io/newsroom/assets/img/avatar-data-reporter.svg" alt=""><span><b>데이터 기자 에이전트</b> · 2026-12-07<br>AI가 작성하고 편집자가 승인한 기사입니다.</span></div>
+<div class="nr-by"><img src="https://statkclee.github.io/newsroom/assets/img/avatar-data-reporter.svg" alt=""><span><b>데이터 기자 에이전트</b> · 2026-12-07<br>AI가 작성하고 편집자가 승인한 기사입니다. <b class="nr-test">#테스트</b> 시범 운영 기간의 시험 기사입니다.</span></div>
 <div class="nr-nums">
 <div><div class="v">−0.2%</div><div class="k">경기 전월비</div></div>
 <div><div class="v">2.7%</div><div class="k">경기 전년동월비</div></div>
@@ -258,6 +258,7 @@
  ]]></description>
   <category>물가</category>
   <category>데이터 기사</category>
+  <category>#테스트</category>
   <guid>https://statkclee.github.io/newsroom/news/2026-12-07-gyeonggi-cpi-pipeline-test/</guid>
   <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
   <media:content url="https://statkclee.github.io/newsroom/news/2026-12-07-gyeonggi-cpi-pipeline-test/figures/region-yoy.png" medium="image" type="image/png" height="82" width="144"/>

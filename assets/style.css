@@ -97,3 +97,7 @@ div.quarto-post .thumbnail img { border: 1px solid #cfcfcf; object-fit: contain 
   .nr-fig.sm { height: auto; } .nr-nums > div { flex-basis: 120px; }
 }
 @media (min-width: 861px) and (max-width: 1080px) { .nr-ticker { grid-template-columns: repeat(3, 1fr); } }
+
+/* 시험 기사의 꼬리표 — #테스트 (2026-12-07) */
+.nr-test { display: inline-block; color: #a63d2f; border: 1px solid #a63d2f; border-radius: 3px; padding: 0 6px; font-size: .78rem; font-weight: 700; line-height: 1.5; margin-right: 2px; }
+.quarto-category { }
