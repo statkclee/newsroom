@@ -16,18 +16,65 @@ code { color: #111; background: #f6f6f6; }
 
 /* 얼굴 — 로고 · 제호 · 기자 아바타 · 숫자 띠 */
 .navbar-brand img { height: 26px; border-radius: 6px; }
-.nr-mast { display: flex; align-items: center; gap: 14px; padding: 6px 0 18px; margin-bottom: 14px; border-bottom: 2px solid #111; }
-.nr-mast img { width: 54px; height: 54px; }
-.nr-name { font-size: 1.9rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
-.nr-tag { color: #666; font-size: .92rem; margin-top: 4px; }
 .nr-by { display: flex; align-items: center; gap: 12px; color: #666; font-size: .9rem; line-height: 1.5; margin: 0 0 18px; }
 .nr-by img { width: 46px; height: 46px; border-radius: 50%; border: 1px solid #cfcfcf; }
 .nr-by b { color: #111; }
 .nr-nums { display: flex; flex-wrap: wrap; gap: 0; border-top: 2px solid #111; border-bottom: 1px solid #cfcfcf; margin: 0 0 22px; }
 .nr-nums > div { flex: 1 1 160px; padding: 12px 14px 12px 0; }
-.nr-nums .v { font-size: 1.7rem; font-weight: 800; color: #a63d2f; letter-spacing: -0.02em; line-height: 1.15; }
+.nr-nums .v { font-size: 1.7rem; white-space: nowrap; font-weight: 800; color: #a63d2f; letter-spacing: -0.02em; line-height: 1.15; }
 .nr-nums .k { color: #666; font-size: .84rem; margin-top: 3px; }
 .nr-staff > div { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-bottom: 1px solid #cfcfcf; }
 .nr-staff img { width: 64px; height: 64px; border-radius: 50%; border: 1px solid #cfcfcf; }
 div.quarto-post .thumbnail img { border: 1px solid #cfcfcf; object-fit: contain !important; background: #fff; }
 .quarto-title-meta { display: none !important; }      /* 기자 줄은 본문 머리의 아바타 줄이 대신한다 */
+
+/* 대문 — tools/front.py 가 짓는다 */
+.nr-front { max-width: 1180px; margin: 0 auto; padding: 8px 24px 60px; }
+.nr-front h2, .nr-front h4 { color: #111 !important; font-weight: 800 !important; opacity: 1 !important; }
+.nr-front h4 { font-weight: 700 !important; }
+.nr-front a { color: inherit; text-decoration: none; }
+.nr-front a:hover { color: #a63d2f; }
+.nr-front h3 { font-size: .8rem; letter-spacing: .08em; color: #666; border-top: 2px solid #111; padding-top: 9px; margin: 0 0 14px; font-weight: 700; }
+.nr-front section { margin-top: 38px; }
+.nr-mast { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding: 18px 0 16px; border-bottom: 3px double #111; }
+.nr-brand { display: flex; align-items: center; gap: 16px; }
+.nr-brand img { width: 68px; height: 68px; }
+.nr-name { font-size: 3rem; font-weight: 800; letter-spacing: -0.04em; line-height: 1; }
+.nr-tag { color: #666; font-size: .9rem; margin-top: 8px; }
+.nr-date { color: #666; font-size: .84rem; text-align: right; line-height: 1.5; }
+.nr-ticker { display: grid; grid-template-columns: repeat(6, 1fr); border-bottom: 1px solid #cfcfcf; }
+.nr-ticker a { padding: 14px 14px 13px; border-right: 1px solid #cfcfcf; display: block; min-width: 0; }
+.nr-ticker a:first-child { padding-left: 0; } .nr-ticker a:last-child { border-right: 0; }
+.nr-ticker .k { font-size: .74rem; font-weight: 700; color: #a63d2f; letter-spacing: .04em; }
+.nr-ticker .v { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.25; color: #111; white-space: nowrap; }
+.nr-ticker .s { font-size: .72rem; color: #666; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nr-top { display: grid; grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr); gap: 40px; padding-top: 28px; }
+.nr-kicker { font-size: .76rem; font-weight: 700; color: #a63d2f; letter-spacing: .05em; }
+.nr-lead h2 { font-size: 2.7rem; font-weight: 800; line-height: 1.22; letter-spacing: -0.035em; margin: 8px 0 12px; border: 0; padding: 0; }
+.nr-dek { font-size: 1.12rem; color: #333; margin: 0 0 16px; line-height: 1.7; }
+.nr-fig { display: block; border: 1px solid #cfcfcf; padding: 6px; background: #fff; }
+.nr-fig img { width: 100%; display: block; }
+.nr-fig.sm { height: 150px; overflow: hidden; margin-bottom: 12px; }
+.nr-fig.sm img { height: 100%; object-fit: contain; object-position: left top; }
+.nr-lead .nr-nums { margin: 16px 0 10px; }
+.nr-who { display: flex; align-items: center; gap: 8px; color: #666; font-size: .84rem; }
+.nr-who img { width: 30px; height: 30px; border-radius: 50%; border: 1px solid #cfcfcf; }
+.nr-item { display: block; padding: 0 0 16px; margin-bottom: 16px; border-bottom: 1px solid #cfcfcf; }
+.nr-item:last-child { border-bottom: 0; }
+.nr-big { font-size: 1.9rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.2; color: #a63d2f; white-space: nowrap; }
+.nr-item h4, .nr-card h4 { font-size: 1.06rem; font-weight: 700; line-height: 1.42; letter-spacing: -0.01em; margin: 4px 0 0; }
+.nr-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px 28px; }
+.nr-card p { font-size: .88rem; color: #555; margin: 6px 0 0; line-height: 1.6; }
+.nr-fields { display: flex; flex-wrap: wrap; gap: 8px; }
+.nr-fields a { border: 1px solid #111; padding: 5px 13px; font-size: .9rem; }
+.nr-fields a b { color: #a63d2f; margin-left: 6px; }
+.nr-fields a.all { border-color: #a63d2f; color: #a63d2f; font-weight: 700; }
+.nr-agents { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.nr-agent { display: flex; align-items: center; gap: 16px; border: 1px solid #cfcfcf; padding: 16px 18px; }
+.nr-agent img { width: 72px; height: 72px; border-radius: 50%; border: 1px solid #cfcfcf; flex: 0 0 auto; }
+.nr-agent h4 { margin: 0 0 4px; font-size: 1.02rem; font-weight: 700; } .nr-agent p { margin: 0; font-size: .88rem; color: #555; line-height: 1.6; }
+@media (max-width: 860px) {
+  .nr-top { grid-template-columns: 1fr; } .nr-ticker { grid-template-columns: repeat(2, 1fr); } .nr-ticker a:first-child { padding-left: 14px; }
+  .nr-cards, .nr-agents { grid-template-columns: 1fr; } .nr-lead h2 { font-size: 1.7rem; } .nr-name { font-size: 2.2rem; }
+}
+.nr-front h2 a { font-weight: 800 !important; color: #111; } .nr-front h4 a { font-weight: 700 !important; }
