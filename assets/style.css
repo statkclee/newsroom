@@ -78,3 +78,22 @@ div.quarto-post .thumbnail img { border: 1px solid #cfcfcf; object-fit: contain 
   .nr-cards, .nr-agents { grid-template-columns: 1fr; } .nr-lead h2 { font-size: 1.7rem; } .nr-name { font-size: 2.2rem; }
 }
 .nr-front h2 a { font-weight: 800 !important; color: #111; } .nr-front h4 a { font-weight: 700 !important; }
+/* 좁은 화면 — 넘치지 않게 */
+.nr-front, .nr-front * { box-sizing: border-box; min-width: 0; }
+.nr-front { overflow-wrap: anywhere; word-break: keep-all; }
+.nr-ticker { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+.nr-ticker a { border-bottom: 1px solid #cfcfcf; margin-bottom: -1px; }
+.nr-ticker a:first-child { padding-left: 14px; }
+.nr-big, .nr-ticker .v, .nr-nums .v { white-space: normal; }
+@media (max-width: 1080px) { .nr-cards { grid-template-columns: repeat(2, 1fr); } .nr-top { gap: 28px; } .nr-lead h2 { font-size: 2.1rem; } }
+@media (max-width: 860px) {
+  .nr-front { padding: 4px 16px 40px; }
+  .nr-side { display: grid; grid-template-columns: 1fr 1fr; gap: 0 22px; } .nr-side h3 { grid-column: 1 / -1; }
+  .nr-mast { align-items: flex-start; } .nr-date { text-align: left; } .nr-brand img { width: 52px; height: 52px; }
+}
+@media (max-width: 560px) {
+  .nr-cards, .nr-side { grid-template-columns: 1fr; } .nr-ticker { grid-template-columns: 1fr 1fr; }
+  .nr-lead h2 { font-size: 1.55rem; } .nr-dek { font-size: 1rem; } .nr-big { font-size: 1.6rem; } .nr-ticker .v { font-size: 1.15rem; }
+  .nr-fig.sm { height: auto; } .nr-nums > div { flex-basis: 120px; }
+}
+@media (min-width: 861px) and (max-width: 1080px) { .nr-ticker { grid-template-columns: repeat(3, 1fr); } }
