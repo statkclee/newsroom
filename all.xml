@@ -10,7 +10,7 @@
 <atom:link href="https://statkclee.github.io/newsroom/all.xml" rel="self" type="application/rss+xml"/>
 <description>데이터로 읽는 뉴스 — 기사는 AI가 작성하고 편집자가 승인합니다</description>
 <generator>quarto-1.11.6</generator>
-<lastBuildDate>Sun, 06 Dec 2026 15:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>11월 소비자물가 2.7% 상승…10월보다 0.1%p 낮아져</title>
   <dc:creator>기자 에이전트</dc:creator>
@@ -35,7 +35,7 @@
   <category>기사</category>
   <category>#테스트</category>
   <guid>https://statkclee.github.io/newsroom/news/2026-12-07-11월-소비자물가/</guid>
-  <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>9월 출생아 2만 5,113명, 12.2% 늘어…올해 누계는 14.3% 증가</title>
@@ -71,7 +71,7 @@
   <category>인구</category>
   <category>데이터 기사</category>
   <guid>https://statkclee.github.io/newsroom/news/2026-12-07-births-2026-09/</guid>
-  <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://statkclee.github.io/newsroom/news/2026-12-07-births-2026-09/figures/births-by-region.png" medium="image" type="image/png" height="82" width="144"/>
 </item>
 <item>
@@ -108,7 +108,7 @@
   <category>미디어</category>
   <category>데이터 기사</category>
   <guid>https://statkclee.github.io/newsroom/news/2026-12-07-broadcast-revenue-2025/</guid>
-  <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://statkclee.github.io/newsroom/news/2026-12-07-broadcast-revenue-2025/figures/broadcast-by-group.png" medium="image" type="image/png" height="43" width="144"/>
 </item>
 <item>
@@ -146,7 +146,7 @@
   <category>데이터 기사</category>
   <category>#테스트</category>
   <guid>https://statkclee.github.io/newsroom/news/2026-12-07-cpi-2026-11/</guid>
-  <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://statkclee.github.io/newsroom/news/2026-12-07-cpi-2026-11/figures/cpi-yoy.png" medium="image" type="image/png" height="72" width="144"/>
 </item>
 <item>
@@ -186,7 +186,7 @@
   <category>물가</category>
   <category>데이터 기사</category>
   <guid>https://statkclee.github.io/newsroom/news/2026-12-07-cpi-regions-2026-11/</guid>
-  <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://statkclee.github.io/newsroom/news/2026-12-07-cpi-regions-2026-11/figures/region-yoy.png" medium="image" type="image/png" height="82" width="144"/>
 </item>
 <item>
@@ -222,7 +222,7 @@
   <category>주거</category>
   <category>데이터 기사</category>
   <guid>https://statkclee.github.io/newsroom/news/2026-12-07-foreign-owned-housing-2026-06/</guid>
-  <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://statkclee.github.io/newsroom/news/2026-12-07-foreign-owned-housing-2026-06/figures/foreign-homes-by-region.png" medium="image" type="image/png" height="86" width="144"/>
 </item>
 <item>
@@ -260,7 +260,7 @@
   <category>데이터 기사</category>
   <category>#테스트</category>
   <guid>https://statkclee.github.io/newsroom/news/2026-12-07-gyeonggi-cpi-pipeline-test/</guid>
-  <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://statkclee.github.io/newsroom/news/2026-12-07-gyeonggi-cpi-pipeline-test/figures/region-yoy.png" medium="image" type="image/png" height="82" width="144"/>
 </item>
 <item>
@@ -296,7 +296,7 @@
   <category>금융</category>
   <category>데이터 기사</category>
   <guid>https://statkclee.github.io/newsroom/news/2026-12-07-household-loans-2026-10/</guid>
-  <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://statkclee.github.io/newsroom/news/2026-12-07-household-loans-2026-10/figures/loans-monthly.png" medium="image" type="image/png" height="47" width="144"/>
 </item>
 <item>
@@ -333,7 +333,7 @@
   <category>인구</category>
   <category>데이터 기사</category>
   <guid>https://statkclee.github.io/newsroom/news/2026-12-07-marriages-2026-09/</guid>
-  <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://statkclee.github.io/newsroom/news/2026-12-07-marriages-2026-09/figures/marriages-by-region.png" medium="image" type="image/png" height="82" width="144"/>
 </item>
 <item>
@@ -367,7 +367,7 @@
   <category>인구</category>
   <category>데이터 기사</category>
   <guid>https://statkclee.github.io/newsroom/news/2026-12-07-natural-decrease-2026-09/</guid>
-  <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://statkclee.github.io/newsroom/news/2026-12-07-natural-decrease-2026-09/figures/natural-by-region.png" medium="image" type="image/png" height="82" width="144"/>
 </item>
 <item>
@@ -403,7 +403,7 @@
   <category>가계</category>
   <category>데이터 기사</category>
   <guid>https://statkclee.github.io/newsroom/news/2026-12-07-net-worth-2026/</guid>
-  <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://statkclee.github.io/newsroom/news/2026-12-07-net-worth-2026/figures/net-worth-by-age.png" medium="image" type="image/png" height="35" width="144"/>
 </item>
 <item>
@@ -440,7 +440,7 @@
   <category>지역</category>
   <category>데이터 기사</category>
   <guid>https://statkclee.github.io/newsroom/news/2026-12-07-regional-output-2026-q3/</guid>
-  <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://statkclee.github.io/newsroom/news/2026-12-07-regional-output-2026-q3/figures/output-by-region.png" medium="image" type="image/png" height="82" width="144"/>
 </item>
 <item>
@@ -476,7 +476,7 @@
   <category>지역</category>
   <category>데이터 기사</category>
   <guid>https://statkclee.github.io/newsroom/news/2026-12-07-regional-retail-2026-q3/</guid>
-  <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://statkclee.github.io/newsroom/news/2026-12-07-regional-retail-2026-q3/figures/retail-by-region.png" medium="image" type="image/png" height="82" width="144"/>
 </item>
 <item>
@@ -513,7 +513,7 @@
   <category>유통</category>
   <category>데이터 기사</category>
   <guid>https://statkclee.github.io/newsroom/news/2026-12-07-retail-sales-2026-10/</guid>
-  <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://statkclee.github.io/newsroom/news/2026-12-07-retail-sales-2026-10/figures/retail-yoy.png" medium="image" type="image/png" height="72" width="144"/>
 </item>
 </channel>
