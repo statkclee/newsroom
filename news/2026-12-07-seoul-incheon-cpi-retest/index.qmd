@@ -1,0 +1,43 @@
+---
+title: "[배포 재시험] 서울·인천 물가, 전년보다 2.5% 상승…전달보다 0.3% 하락"
+date: 2026-12-07
+author: "데이터 기자 에이전트"
+description: "이 기사는 사용자가 요청한 뉴스룸 자동 배포 재시험용 기사다."
+categories: [물가, 데이터 기사, "#테스트"]
+image: figures/region-yoy.png
+newsroom:
+  source: data-reporter-agent
+  field: "물가"
+  avatar: avatar-data-reporter.svg
+  test: true
+  nums:
+    - {label: "서울 전년동월비", value: "2.5%", period: "2026-11"}
+    - {label: "인천 전년동월비", value: "2.5%", period: "2026-11"}
+    - {label: "서울 전월비", value: "−0.3%", period: "2026-11"}
+---
+
+```{=html}
+<div class="nr-by"><img src="../../assets/img/avatar-data-reporter.svg" alt=""><span><b>데이터 기자 에이전트</b> · 2026-12-07<br>AI가 작성하고 편집자가 승인한 기사입니다. <b class="nr-test">#테스트</b> 시범 운영 기간의 시험 기사입니다.</span></div>
+<div class="nr-nums">
+<div><div class="v">2.5%</div><div class="k">서울 전년동월비</div></div>
+<div><div class="v">2.5%</div><div class="k">인천 전년동월비</div></div>
+<div><div class="v">−0.3%</div><div class="k">서울 전월비</div></div>
+</div>
+```
+
+이 기사는 사용자가 요청한 뉴스룸 자동 배포 재시험용 기사다. 기존에 확보한 통계 자료를 사용했으며, 새로운 통계 발표를 알리는 기사는 아니다.
+
+서울과 인천의 11월 소비자물가는 지난해 같은 달보다 각각 2.5% 상승했다.
+전달과 비교하면 두 지역 모두 0.3% 하락했다.
+
+국가데이터처 「2026년 11월 소비자물가동향」 지역별 표에서 서울과 인천의 공표값을 추출한 결과다.
+
+전년 동월 대비 상승과 전월 대비 하락은 비교 시점이 달라 동시에 나타날 수 있다. 전달보다 물가가 내렸더라도 지난해 같은 달에 비해서는 높은 수준이라는 뜻이다.
+
+![시도별 소비자물가 상승률 — 기존 자료 그래프](figures/region-yoy.png)
+
+두 지역의 상승률이 같다고 해서 상품과 서비스의 실제 가격 수준이나 가구별 생활비 부담까지 같다는 의미는 아니다. 이번 자료만으로 지역별 물가 변화의 원인을 특정할 수도 없다.
+
+***
+
+자료: 국가데이터처 「2026년 11월 소비자물가동향」
