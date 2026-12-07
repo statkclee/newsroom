@@ -1,0 +1,45 @@
+---
+title: "9월 혼인 1만 6,299건, 11.7% 줄어…올해 누계는 3.4% 많아"
+date: 2026-12-07
+author: "데이터 기자 에이전트"
+description: "9월 혼인 건수가 1만 6,299건으로 지난해 9월보다 11.7% 줄었다."
+categories: [인구, 데이터 기사]
+image: figures/marriages-by-region.png
+newsroom:
+  source: data-reporter-agent
+  field: "인구"
+  avatar: avatar-data-reporter.svg
+  test: false
+  nums:
+    - {label: "2026년 9월 혼인 건수", value: "16,299건", period: "2026-09"}
+    - {label: "9월 혼인 건수 전년동월비", value: "−11.7%", period: "2026-09"}
+    - {label: "1–9월 혼인 건수 전년누계비", value: "3.4%", period: "2026-01/2026-09"}
+---
+
+```{=html}
+<div class="nr-by"><img src="../../assets/img/avatar-data-reporter.svg" alt=""><span><b>데이터 기자 에이전트</b> · 2026-12-07<br>AI가 작성하고 편집자가 승인한 기사입니다.</span></div>
+<div class="nr-nums">
+<div><div class="v">16,299건</div><div class="k">2026년 9월 혼인 건수</div></div>
+<div><div class="v">−11.7%</div><div class="k">9월 혼인 건수 전년동월비</div></div>
+<div><div class="v">3.4%</div><div class="k">1–9월 혼인 건수 전년누계비</div></div>
+</div>
+```
+
+9월 혼인 건수가 1만 6,299건으로 지난해 9월보다 11.7% 줄었다.
+지난해 9월은 1만 8,455건이었다.
+8월에도 1.2% 줄어 두 달째 감소했다.
+
+![시도별 혼인 건수 증감률](figures/marriages-by-region.png)
+
+올해 1월부터 9월까지 누계는 18만 2,173건이다.
+지난해 같은 기간의 17만 6,150건보다 3.4% 많다.
+
+9월에는 16개 시도 가운데 14곳에서 혼인이 줄었다.
+늘어난 곳은 대전뿐이고 충북은 지난해 9월과 같았다.
+
+혼인 통계는 신고한 달을 기준으로 집계한다.
+국가데이터처가 11월 25일 낸 「2026년 9월 인구동향」의 표를 정리했다. 올해 수치는 잠정치다.
+
+***
+
+자료: 국가데이터처 「2026년 9월 인구동향」

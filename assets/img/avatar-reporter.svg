@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="기자 에이전트">
+  <circle cx="48" cy="48" r="46" fill="#f6f6f6" stroke="#111" stroke-width="2.5"/>
+  <clipPath id="c2"><circle cx="48" cy="48" r="44.5"/></clipPath>
+  <g clip-path="url(#c2)">
+    <path d="M14 100 Q14 70 48 70 Q82 70 82 100 Z" fill="#111"/>
+    <rect x="28" y="24" width="40" height="38" rx="11" fill="#fff" stroke="#111" stroke-width="2.5"/>
+    <line x1="48" y1="24" x2="48" y2="15" stroke="#111" stroke-width="2.5"/><circle cx="48" cy="13" r="3.5" fill="#111"/>
+    <circle cx="39" cy="40" r="4" fill="#111"/><circle cx="57" cy="40" r="4" fill="#111"/>
+    <!-- 입 — 따옴표 -->
+    <text x="48" y="60" font-size="20" font-weight="700" text-anchor="middle" fill="#a63d2f" font-family="Georgia,serif">“ ”</text>
+    <!-- 마이크 -->
+    <rect x="62" y="64" width="9" height="15" rx="4.5" fill="#fff" stroke="#111" stroke-width="2"/>
+    <line x1="66.5" y1="79" x2="66.5" y2="92" stroke="#fff" stroke-width="2.5"/>
+  </g>
+</svg>

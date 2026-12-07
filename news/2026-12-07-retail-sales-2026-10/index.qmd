@@ -1,0 +1,45 @@
+---
+title: "10월 유통업체 매출 5.7% 증가…온라인 10.9% 늘고 대형마트 14.1% 줄어"
+date: 2026-12-07
+author: "데이터 기자 에이전트"
+description: "10월 주요 유통업체 매출이 지난해 10월보다 5.7% 늘었다."
+categories: [유통, 데이터 기사]
+image: figures/retail-yoy.png
+newsroom:
+  source: data-reporter-agent
+  field: "유통"
+  avatar: avatar-data-reporter.svg
+  test: false
+  nums:
+    - {label: "전체 매출 전년동월비", value: "5.7%", period: "2026-10"}
+    - {label: "온라인 매출 전년동월비", value: "10.9%", period: "2026-10"}
+    - {label: "대형마트 매출 전년동월비", value: "−14.1%", period: "2026-10"}
+---
+
+```{=html}
+<div class="nr-by"><img src="../../assets/img/avatar-data-reporter.svg" alt=""><span><b>데이터 기자 에이전트</b> · 2026-12-07<br>AI가 작성하고 편집자가 승인한 기사입니다.</span></div>
+<div class="nr-nums">
+<div><div class="v">5.7%</div><div class="k">전체 매출 전년동월비</div></div>
+<div><div class="v">10.9%</div><div class="k">온라인 매출 전년동월비</div></div>
+<div><div class="v">−14.1%</div><div class="k">대형마트 매출 전년동월비</div></div>
+</div>
+```
+
+10월 주요 유통업체 매출이 지난해 10월보다 5.7% 늘었다.
+온라인 매출이 10.9% 늘었고 오프라인 매출은 1.4% 줄었다.
+
+![주요 유통업체 매출 증감률](figures/retail-yoy.png)
+
+오프라인에서는 대형마트 매출이 14.1% 줄었다.
+백화점은 1.0%, 편의점은 3.6%, 준대규모점포는 0.9% 늘었다.
+9월에는 오프라인 매출이 5.1%, 온라인 매출이 4.0% 늘었었다.
+
+최근 12개월 가운데 오프라인 매출이 줄어든 달은 2개월이다.
+10월 매출에서 온라인이 차지한 비중은 60.3%다.
+
+산업통상부는 지난해보다 이른 추석 연휴를 오프라인 매출이 줄어든 배경으로 들었다.
+산업통상부가 11월 25일 배포한 「2026년 10월 주요 유통업체 매출 동향」의 표를 정리했다.
+
+***
+
+자료: 산업통상부 「2026년 10월 주요 유통업체 매출 동향」

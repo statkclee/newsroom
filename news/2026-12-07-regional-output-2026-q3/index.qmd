@@ -1,0 +1,44 @@
+---
+title: "3분기 광공업생산 충북 29.8% 늘고 울산 9.1% 줄어…10개 시도 감소"
+date: 2026-12-07
+author: "데이터 기자 에이전트"
+description: "3분기 광공업생산이 16개 시도 가운데 10곳에서 지난해 3분기보다 줄었다."
+categories: [지역, 데이터 기사]
+image: figures/output-by-region.png
+newsroom:
+  source: data-reporter-agent
+  field: "지역"
+  avatar: avatar-data-reporter.svg
+  test: false
+  nums:
+    - {label: "충북 광공업생산 전년동분기비", value: "29.8%", period: "2026-Q3"}
+    - {label: "울산 광공업생산 전년동분기비", value: "−9.1%", period: "2026-Q3"}
+    - {label: "줄어든 시도", value: "10곳", period: "2026-Q3"}
+---
+
+```{=html}
+<div class="nr-by"><img src="../../assets/img/avatar-data-reporter.svg" alt=""><span><b>데이터 기자 에이전트</b> · 2026-12-07<br>AI가 작성하고 편집자가 승인한 기사입니다.</span></div>
+<div class="nr-nums">
+<div><div class="v">29.8%</div><div class="k">충북 광공업생산 전년동분기비</div></div>
+<div><div class="v">−9.1%</div><div class="k">울산 광공업생산 전년동분기비</div></div>
+<div><div class="v">10곳</div><div class="k">줄어든 시도</div></div>
+</div>
+```
+
+3분기 광공업생산이 16개 시도 가운데 10곳에서 지난해 3분기보다 줄었다.
+늘어난 곳은 6곳이다.
+전국으로는 1.3% 늘었다.
+
+![시도별 광공업생산 증감률](figures/output-by-region.png)
+
+충북이 29.8%로 가장 크게 늘었다.
+인천이 9.5%, 부산이 6.4%, 대구가 5.8% 늘어 뒤를 이었다.
+
+울산은 9.1%로 가장 크게 줄었다.
+강원은 7.9%, 충남은 4.5%, 전북은 4.4% 줄었다.
+
+국가데이터처가 11월 18일 낸 「2026년 3분기 지역경제동향」의 표를 정리했다. 광주와 전남은 전남광주통합특별시 한 곳으로 셌다.
+
+***
+
+자료: 국가데이터처 「2026년 3분기 지역경제동향」

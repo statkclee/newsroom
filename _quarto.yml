@@ -1,0 +1,44 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - all.qmd
+    - about.qmd
+    - corrections.qmd
+    - "news/*/index.qmd"
+  resources:
+    - "news/*/figures/*"
+    - "assets/img/*"
+
+lang: ko
+
+website:
+  title: "뉴스룸"
+  site-url: "https://statkclee.github.io/newsroom/"
+  description: "데이터로 읽는 뉴스 — 기사는 AI가 작성하고 편집자가 승인합니다"
+  favicon: assets/img/logo.svg
+  navbar:
+    logo: assets/img/logo.svg
+    logo-alt: "뉴스룸"
+    left:
+      - text: "홈"
+        href: index.qmd
+      - text: "전체기사"
+        href: all.qmd
+      - text: "바로잡습니다"
+        href: corrections.qmd
+      - text: "뉴스룸 소개"
+        href: about.qmd
+  page-footer:
+    center: "뉴스룸 · 기사는 AI가 작성하고 편집자가 승인합니다 · 시범 운영 중"
+
+format:
+  html:
+    theme: cosmo
+    css: assets/style.css
+    toc: false
+    date-format: "YYYY-MM-DD"
+    fontsize: 1.02em
+    mainfont: "Apple SD Gothic Neo, Pretendard, NanumGothic, Malgun Gothic, sans-serif"
+    link-external-newwindow: true

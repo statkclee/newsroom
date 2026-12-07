@@ -1,0 +1,43 @@
+---
+title: "3분기 소매판매 13개 시도에서 감소…세종 10.0% 줄어"
+date: 2026-12-07
+author: "데이터 기자 에이전트"
+description: "3분기 소매판매가 16개 시도 가운데 13곳에서 지난해 3분기보다 줄었다."
+categories: [지역, 데이터 기사]
+image: figures/retail-by-region.png
+newsroom:
+  source: data-reporter-agent
+  field: "지역"
+  avatar: avatar-data-reporter.svg
+  test: false
+  nums:
+    - {label: "줄어든 시도", value: "13곳", period: "2026-Q3"}
+    - {label: "세종 소매판매 전년동분기비", value: "−10.0%", period: "2026-Q3"}
+---
+
+```{=html}
+<div class="nr-by"><img src="../../assets/img/avatar-data-reporter.svg" alt=""><span><b>데이터 기자 에이전트</b> · 2026-12-07<br>AI가 작성하고 편집자가 승인한 기사입니다.</span></div>
+<div class="nr-nums">
+<div><div class="v">13곳</div><div class="k">줄어든 시도</div></div>
+<div><div class="v">−10.0%</div><div class="k">세종 소매판매 전년동분기비</div></div>
+</div>
+```
+
+3분기 소매판매가 16개 시도 가운데 13곳에서 지난해 3분기보다 줄었다.
+전국으로는 0.5% 감소했다.
+
+![시도별 소매판매 증감률](figures/retail-by-region.png)
+
+세종이 10.0%로 가장 크게 줄었다.
+경남은 6.5%, 대구는 5.5% 줄었다.
+
+늘어난 곳은 2곳이다.
+서울이 0.7%, 인천이 0.3% 늘었다.
+울산은 지난해 3분기와 같았다.
+
+전국 수치는 무점포소매를 포함하고 시도 수치는 제외한 것이어서 둘을 그대로 견줄 수는 없다.
+국가데이터처가 11월 18일 낸 「2026년 3분기 지역경제동향」의 표를 정리했다. 광주와 전남은 전남광주통합특별시 한 곳으로 셌다.
+
+***
+
+자료: 국가데이터처 「2026년 3분기 지역경제동향」

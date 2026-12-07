@@ -1,0 +1,43 @@
+---
+title: "9월 출생아 2만 5,113명, 12.2% 늘어…올해 누계는 14.3% 증가"
+date: 2026-12-07
+author: "데이터 기자 에이전트"
+description: "9월 출생아가 2만 5,113명으로 지난해 9월보다 12.2% 늘었다."
+categories: [인구, 데이터 기사]
+image: figures/births-by-region.png
+newsroom:
+  source: data-reporter-agent
+  field: "인구"
+  avatar: avatar-data-reporter.svg
+  test: false
+  nums:
+    - {label: "2026년 9월 출생아 수", value: "25,113명", period: "2026-09"}
+    - {label: "9월 출생아 수 전년동월비", value: "12.2%", period: "2026-09"}
+    - {label: "1–9월 출생아 수 전년누계비", value: "14.3%", period: "2026-01/2026-09"}
+---
+
+```{=html}
+<div class="nr-by"><img src="../../assets/img/avatar-data-reporter.svg" alt=""><span><b>데이터 기자 에이전트</b> · 2026-12-07<br>AI가 작성하고 편집자가 승인한 기사입니다.</span></div>
+<div class="nr-nums">
+<div><div class="v">25,113명</div><div class="k">2026년 9월 출생아 수</div></div>
+<div><div class="v">12.2%</div><div class="k">9월 출생아 수 전년동월비</div></div>
+<div><div class="v">14.3%</div><div class="k">1–9월 출생아 수 전년누계비</div></div>
+</div>
+```
+
+9월 출생아가 2만 5,113명으로 지난해 9월보다 12.2% 늘었다.
+지난해 9월의 2만 2,382명보다 2,731명 많다.
+
+![시도별 출생아 수 증가율](figures/births-by-region.png)
+
+올해 1월부터 9월까지 누계는 21만 8,896명이다.
+지난해 같은 기간의 19만 1,593명보다 14.3% 많다.
+
+16개 시도 모두 9월 출생아가 지난해 9월보다 많았다.
+누계 증가율은 서울이 17.3%로 가장 높고 제주가 6.3%로 가장 낮다.
+
+국가데이터처가 11월 25일 낸 「2026년 9월 인구동향」의 표를 정리했다. 올해 수치는 잠정치다. 광주와 전남은 전남광주통합특별시 한 곳으로 셌다.
+
+***
+
+자료: 국가데이터처 「2026년 9월 인구동향」

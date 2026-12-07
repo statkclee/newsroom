@@ -1,0 +1,16 @@
+---
+title: "전체기사"
+listing:
+  contents: "news/*/index.qmd"
+  sort: "date desc"
+  date-format: "YYYY-MM-DD"       # 한국어 기본 날짜 꼴은 목록 틀에서 렌더 경고를 낸다(2026-12-07, Quarto 1.11.6)
+  type: default
+  categories: true
+  image-align: right
+  image-height: 110px
+  page-size: 30
+  fields: [image, date, title, author, description, categories]
+  feed: true
+page-layout: full
+title-block-banner: false
+---

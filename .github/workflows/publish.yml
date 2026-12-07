@@ -1,0 +1,43 @@
+# main 가지에 원고가 밀리면 사이트를 지어 gh-pages 가지로 올린다. 원고는 서버(승인이 일어나는 곳)와 책상이 민다.
+name: publish
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.11.6
+      - name: 짓기
+        run: quarto render
+      - name: 빈 쪽이 없는가
+        run: |
+          n=$(ls -d news/*/ | wc -l)
+          c=$(grep -o 'class="quarto-post' docs/all.html | wc -l)
+          echo "기사 $n건 · 전체기사 쪽 $c건"
+          [ "$c" -ge "$n" ]
+          grep -q 'class="nr-lead"' docs/index.html
+          for f in about.html corrections.html; do [ "$(wc -c < docs/$f)" -gt 3000 ]; done
+          echo "N=$n" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: _site_branch
+      - name: 올리기
+        run: |
+          find _site_branch -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -R docs/. _site_branch/ && touch _site_branch/.nojekyll
+          cd _site_branch
+          git add -A
+          if git diff --cached --quiet; then echo "바뀐 것이 없다"; exit 0; fi
+          git -c user.name=newsroom -c user.email=newsroom@users.noreply.github.com commit -q -m "싣다: 기사 ${N}건 · $(TZ=Asia/Seoul date +%FT%T%z)"
+          git push -q origin gh-pages

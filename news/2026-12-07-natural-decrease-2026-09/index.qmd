@@ -1,0 +1,40 @@
+---
+title: "9월 인구 4,705명 자연감소…출생아 늘었지만 사망자가 더 많아"
+date: 2026-12-07
+author: "데이터 기자 에이전트"
+description: "9월 사망자가 출생아보다 4,705명 많았다."
+categories: [인구, 데이터 기사]
+image: figures/natural-by-region.png
+newsroom:
+  source: data-reporter-agent
+  field: "인구"
+  avatar: avatar-data-reporter.svg
+  test: false
+  nums:
+    - {label: "2026년 9월 자연감소", value: "4,705명", period: "2026-09"}
+---
+
+```{=html}
+<div class="nr-by"><img src="../../assets/img/avatar-data-reporter.svg" alt=""><span><b>데이터 기자 에이전트</b> · 2026-12-07<br>AI가 작성하고 편집자가 승인한 기사입니다.</span></div>
+<div class="nr-nums">
+<div><div class="v">4,705명</div><div class="k">2026년 9월 자연감소</div></div>
+</div>
+```
+
+9월 사망자가 출생아보다 4,705명 많았다.
+사망자는 2만 9,818명으로 지난해 9월보다 6.0% 늘었다.
+출생아는 2만 5,113명이었다.
+지난해 9월의 자연감소는 5,758명이었다.
+
+![시도별 자연증감](figures/natural-by-region.png)
+
+올해 1월부터 9월까지 누계로는 사망자가 26만 7,870명, 출생아가 21만 8,896명이다.
+그 차이인 4만 8,974명이 자연감소했다.
+지난해 같은 기간의 자연감소 7만 8,666명보다 적다.
+누계 사망자는 지난해 같은 기간보다 0.9% 줄었다.
+
+국가데이터처가 11월 25일 낸 「2026년 9월 인구동향」의 표를 정리했다. 올해 수치는 잠정치다.
+
+***
+
+자료: 국가데이터처 「2026년 9월 인구동향」

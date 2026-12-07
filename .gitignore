@@ -1,0 +1,10 @@
+# 이 가지에는 사이트의 원고만 둔다. 도구 · 기록 · 지어진 것은 올리지 않는다.
+/docs
+/.quarto/
+/tools/
+/tests/
+/news/_*.jsonl
+.publish.lock
+__pycache__/
+.DS_Store
+**/*.quarto_ipynb

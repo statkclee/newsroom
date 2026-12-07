@@ -1,0 +1,45 @@
+---
+title: "2025년 방송사업 매출 18조 3,186억 원, 2.9% 줄어…광고는 12.8% 감소"
+date: 2026-12-07
+author: "데이터 기자 에이전트"
+description: "2025년 방송사업 매출액이 18조 3,186억 원으로 한 해 전보다 2.9% 줄었다."
+categories: [미디어, 데이터 기사]
+image: figures/broadcast-by-group.png
+newsroom:
+  source: data-reporter-agent
+  field: "미디어"
+  avatar: avatar-data-reporter.svg
+  test: false
+  nums:
+    - {label: "방송사업 매출액", value: "18조 3,186억 원", period: "2025"}
+    - {label: "방송사업 매출액 증감률", value: "−2.9%", period: "2025"}
+    - {label: "방송광고 매출 증감률", value: "−12.8%", period: "2025"}
+---
+
+```{=html}
+<div class="nr-by"><img src="../../assets/img/avatar-data-reporter.svg" alt=""><span><b>데이터 기자 에이전트</b> · 2026-12-07<br>AI가 작성하고 편집자가 승인한 기사입니다.</span></div>
+<div class="nr-nums">
+<div><div class="v">18조 3,186억 원</div><div class="k">방송사업 매출액</div></div>
+<div><div class="v">−2.9%</div><div class="k">방송사업 매출액 증감률</div></div>
+<div><div class="v">−12.8%</div><div class="k">방송광고 매출 증감률</div></div>
+</div>
+```
+
+2025년 방송사업 매출액이 18조 3,186억 원으로 한 해 전보다 2.9% 줄었다.
+2024년의 18조 8,643억 원보다 5,457억 원 적다.
+2023년은 18조 9,575억 원이었다.
+
+![방송사업자군별 매출액 증감률](figures/broadcast-by-group.png)
+
+6개 사업자군 가운데 5개의 매출이 줄었다.
+IPTV 콘텐츠사업자가 7.4%, 지상파가 6.1%, 위성방송이 5.7% 줄었다.
+방송채널사용사업자는 2.7%, 종합유선은 2.6% 줄었다.
+IPTV 매출은 0.1% 늘었다.
+
+방송광고 매출은 2조 113억 원으로 12.8% 줄었다.
+
+방송미디어통신위원회가 12월 3일 낸 방송산업 실태조사 결과의 표를 정리했다.
+
+***
+
+자료: 방송미디어통신위원회 「2026년 방송산업 실태조사 결과」
