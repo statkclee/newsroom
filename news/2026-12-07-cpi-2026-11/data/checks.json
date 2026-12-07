@@ -1,0 +1,227 @@
+{
+  "story": "2026-12-07-cpi-2026-11",
+  "n": 44,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "total 2025-12 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.316 · 공표 0.3"
+    },
+    {
+      "name": "total 2026-01 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.391 · 공표 0.4"
+    },
+    {
+      "name": "total 2026-02 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.313 · 공표 0.3"
+    },
+    {
+      "name": "total 2026-03 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.338 · 공표 0.3"
+    },
+    {
+      "name": "total 2026-04 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.480 · 공표 0.5"
+    },
+    {
+      "name": "total 2026-05 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.461 · 공표 0.5"
+    },
+    {
+      "name": "total 2026-06 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.058 · 공표 0.1"
+    },
+    {
+      "name": "total 2026-07 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 -0.183 · 공표 -0.2"
+    },
+    {
+      "name": "total 2026-08 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.234 · 공표 0.2"
+    },
+    {
+      "name": "total 2026-09 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.317 · 공표 0.3"
+    },
+    {
+      "name": "total 2026-10 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.249 · 공표 0.2"
+    },
+    {
+      "name": "total 2026-11 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 -0.273 · 공표 -0.3"
+    },
+    {
+      "name": "total 2026-11 전년동월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 2.730 · 공표 2.7"
+    },
+    {
+      "name": "core_ex_food_energy 2025-12 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.167 · 공표 0.2"
+    },
+    {
+      "name": "core_ex_food_energy 2026-01 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.510 · 공표 0.5"
+    },
+    {
+      "name": "core_ex_food_energy 2026-02 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.402 · 공표 0.4"
+    },
+    {
+      "name": "core_ex_food_energy 2026-03 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.096 · 공표 0.1"
+    },
+    {
+      "name": "core_ex_food_energy 2026-04 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.348 · 공표 0.3"
+    },
+    {
+      "name": "core_ex_food_energy 2026-05 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.511 · 공표 0.5"
+    },
+    {
+      "name": "core_ex_food_energy 2026-06 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.009 · 공표 0.0"
+    },
+    {
+      "name": "core_ex_food_energy 2026-07 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.388 · 공표 0.4"
+    },
+    {
+      "name": "core_ex_food_energy 2026-08 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.180 · 공표 0.2"
+    },
+    {
+      "name": "core_ex_food_energy 2026-09 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 -0.094 · 공표 -0.1"
+    },
+    {
+      "name": "core_ex_food_energy 2026-10 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.386 · 공표 0.4"
+    },
+    {
+      "name": "core_ex_food_energy 2026-11 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 -0.060 · 공표 -0.1"
+    },
+    {
+      "name": "core_ex_food_energy 2026-11 전년동월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 2.878 · 공표 2.9"
+    },
+    {
+      "name": "core_ex_agri_oil 2025-12 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.173 · 공표 0.2"
+    },
+    {
+      "name": "core_ex_agri_oil 2026-01 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.465 · 공표 0.5"
+    },
+    {
+      "name": "core_ex_agri_oil 2026-02 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.317 · 공표 0.3"
+    },
+    {
+      "name": "core_ex_agri_oil 2026-03 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.060 · 공표 0.1"
+    },
+    {
+      "name": "core_ex_agri_oil 2026-04 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.325 · 공표 0.3"
+    },
+    {
+      "name": "core_ex_agri_oil 2026-05 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.503 · 공표 0.5"
+    },
+    {
+      "name": "core_ex_agri_oil 2026-06 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.076 · 공표 0.1"
+    },
+    {
+      "name": "core_ex_agri_oil 2026-07 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.102 · 공표 0.1"
+    },
+    {
+      "name": "core_ex_agri_oil 2026-08 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.203 · 공표 0.2"
+    },
+    {
+      "name": "core_ex_agri_oil 2026-09 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.245 · 공표 0.2"
+    },
+    {
+      "name": "core_ex_agri_oil 2026-10 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 0.430 · 공표 0.4"
+    },
+    {
+      "name": "core_ex_agri_oil 2026-11 전월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 -0.084 · 공표 -0.1"
+    },
+    {
+      "name": "core_ex_agri_oil 2026-11 전년동월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 2.849 · 공표 2.8"
+    },
+    {
+      "name": "living 2026-11 전년동월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 2.259 · 공표 2.3"
+    },
+    {
+      "name": "fresh 2026-11 전년동월비 — 지수에서 다시 계산",
+      "pass": true,
+      "detail": "계산 -7.375 · 공표 -7.4"
+    },
+    {
+      "name": "기여도 — 상품 + 서비스 = 총지수",
+      "pass": true,
+      "detail": "1.22 + 1.51 · 총 2.73"
+    },
+    {
+      "name": "두 표의 총지수가 같다",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "가중치의 합이 1000",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

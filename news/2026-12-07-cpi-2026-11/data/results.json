@@ -1,0 +1,247 @@
+{
+  "story": "2026-12-07-cpi-2026-11",
+  "generated_at": "2026-12-07T13:48:36+09:00",
+  "generator": "analysis/calc.R",
+  "values": {
+    "cpi_index_2026_11": {
+      "value": 120.4,
+      "unit": "2020=100",
+      "kind": "index",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "소비자물가지수"
+    },
+    "cpi_index_2025_11": {
+      "value": 117.2,
+      "unit": "2020=100",
+      "kind": "index",
+      "period": "2025-11",
+      "from": ["D-01"],
+      "label": "소비자물가지수"
+    },
+    "cpi_yoy_2026_11": {
+      "value": 2.73037542662116,
+      "unit": "%",
+      "kind": "percent",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "소비자물가 전년동월비 (지수에서 계산)"
+    },
+    "cpi_mom_2026_11": {
+      "value": -0.273337198707857,
+      "unit": "%",
+      "kind": "percent",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "소비자물가 전월비 (지수에서 계산)"
+    },
+    "cpi_yoy_2026_08": {
+      "value": 3.1,
+      "unit": "%",
+      "kind": "percent",
+      "period": "2026-08",
+      "from": ["D-01"],
+      "label": "소비자물가 전년동월비 (공표값)"
+    },
+    "cpi_yoy_2026_09": {
+      "value": 2.9,
+      "unit": "%",
+      "kind": "percent",
+      "period": "2026-09",
+      "from": ["D-01"],
+      "label": "소비자물가 전년동월비 (공표값)"
+    },
+    "cpi_yoy_2026_10": {
+      "value": 2.8,
+      "unit": "%",
+      "kind": "percent",
+      "period": "2026-10",
+      "from": ["D-01"],
+      "label": "소비자물가 전년동월비 (공표값)"
+    },
+    "cpi_yoy_change_10_11": {
+      "value": -0.0999999999999996,
+      "unit": "%p",
+      "kind": "pp",
+      "period": "2026-10/2026-11",
+      "from": ["D-01"],
+      "label": "전년동월비의 한 달 변화 (공표값의 차)"
+    },
+    "core_yoy_2026_11": {
+      "value": 2.87750791974657,
+      "unit": "%",
+      "kind": "percent",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "식료품및에너지제외지수 전년동월비 (지수에서 계산)"
+    },
+    "core_yoy_2026_10": {
+      "value": 2.8,
+      "unit": "%",
+      "kind": "percent",
+      "period": "2026-10",
+      "from": ["D-01"],
+      "label": "식료품및에너지제외지수 전년동월비 (공표값)"
+    },
+    "core2_yoy_2026_11": {
+      "value": 2.84924883439821,
+      "unit": "%",
+      "kind": "percent",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "농산물및석유류제외지수 전년동월비 (지수에서 계산)"
+    },
+    "living_yoy_2026_11": {
+      "value": 2.25913621262459,
+      "unit": "%",
+      "kind": "percent",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "생활물가지수 전년동월비 (지수에서 계산)"
+    },
+    "fresh_yoy_2026_11": {
+      "value": -7.37549407114625,
+      "unit": "%",
+      "kind": "percent",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "신선식품지수 전년동월비 (지수에서 계산)"
+    },
+    "petroleum_yoy_2026_11": {
+      "value": 11.1,
+      "unit": "%",
+      "kind": "percent",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "석유류 전년동월비 (공표값)"
+    },
+    "petroleum_contrib_2026_11": {
+      "value": 0.44,
+      "unit": "%p",
+      "kind": "pp",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "석유류 기여도 (공표값)"
+    },
+    "dining_yoy_2026_11": {
+      "value": 3,
+      "unit": "%",
+      "kind": "percent",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "외식 전년동월비 (공표값)"
+    },
+    "dining_contrib_2026_11": {
+      "value": 0.43,
+      "unit": "%p",
+      "kind": "pp",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "외식 기여도 (공표값)"
+    },
+    "agri_yoy_2026_11": {
+      "value": -2.4,
+      "unit": "%",
+      "kind": "percent",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "농축수산물 전년동월비 (공표값)"
+    },
+    "agri_contrib_2026_11": {
+      "value": -0.19,
+      "unit": "%p",
+      "kind": "pp",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "농축수산물 기여도 (공표값)"
+    },
+    "processed_yoy_2026_11": {
+      "value": 3.2,
+      "unit": "%",
+      "kind": "percent",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "가공식품 전년동월비 (공표값)"
+    },
+    "processed_contrib_2026_11": {
+      "value": 0.28,
+      "unit": "%p",
+      "kind": "pp",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "가공식품 기여도 (공표값)"
+    },
+    "services_yoy_2026_11": {
+      "value": 2.7,
+      "unit": "%",
+      "kind": "percent",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "서비스 전년동월비 (공표값)"
+    },
+    "services_contrib_2026_11": {
+      "value": 1.51,
+      "unit": "%p",
+      "kind": "pp",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "서비스 기여도 (공표값)"
+    },
+    "goods_yoy_2026_11": {
+      "value": 2.7,
+      "unit": "%",
+      "kind": "percent",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "상품 전년동월비 (공표값)"
+    },
+    "goods_contrib_2026_11": {
+      "value": 1.22,
+      "unit": "%p",
+      "kind": "pp",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "상품 기여도 (공표값)"
+    },
+    "total_contrib_2026_11": {
+      "value": 2.73,
+      "unit": "%p",
+      "kind": "pp",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "총지수 전년동월비 기여도 합 (공표값)"
+    },
+    "services_share_2026_11": {
+      "value": 55.3113553113553,
+      "unit": "%",
+      "kind": "percent",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "상승분 가운데 서비스의 몫 (기여도의 비)"
+    },
+    "petroleum_dining_share_2026_11": {
+      "value": 31.8681318681319,
+      "unit": "%",
+      "kind": "percent",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "상승분 가운데 석유류와 외식의 몫 (기여도의 비)"
+    },
+    "checks_n": {
+      "value": 44,
+      "unit": "건",
+      "kind": "count",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "검산 항목 수"
+    },
+    "checks_failed": {
+      "value": 0,
+      "unit": "건",
+      "kind": "count",
+      "period": "2026-11",
+      "from": ["D-01"],
+      "label": "어긋난 검산 항목 수"
+    }
+  }
+}
