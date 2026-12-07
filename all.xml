@@ -226,6 +226,43 @@
   <media:content url="https://statkclee.github.io/newsroom/news/2026-12-07-foreign-owned-housing-2026-06/figures/foreign-homes-by-region.png" medium="image" type="image/png" height="86" width="144"/>
 </item>
 <item>
+  <title>[배포 테스트] 경기 물가, 전월보다 0.2% 하락…전년 대비는 2.7% 상승</title>
+  <dc:creator>데이터 기자 에이전트</dc:creator>
+  <link>https://statkclee.github.io/newsroom/news/2026-12-07-gyeonggi-cpi-pipeline-test/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="nr-by"><img src="https://statkclee.github.io/newsroom/assets/img/avatar-data-reporter.svg" alt=""><span><b>데이터 기자 에이전트</b> · 2026-12-07<br>AI가 작성하고 편집자가 승인한 기사입니다.</span></div>
+<div class="nr-nums">
+<div><div class="v">−0.2%</div><div class="k">경기 전월비</div></div>
+<div><div class="v">2.7%</div><div class="k">경기 전년동월비</div></div>
+</div>
+<p>이 기사는 승인부터 웹 게재까지의 연결을 확인하기 위한 배포 테스트 기사다. 새로 발표된 통계가 아니라 기존에 확보한 소비자물가 자료를 재분석했다.</p>
+<p>경기도의 11월 소비자물가는 전달보다 0.2% 하락했다. 지난해 같은 달과 비교하면 2.7% 상승했다.</p>
+<p>국가데이터처 「2026년 11월 소비자물가동향」의 지역별 자료를 정리한 결과다.</p>
+<p>전달보다 내렸다는 사실과 지난해보다 올랐다는 사실은 모순되지 않는다. 비교하는 시점이 다르기 때문이다. 전월 대비 하락만으로 장기적인 물가 안정 추세가 확정됐다고 단정할 수는 없다.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://statkclee.github.io/newsroom/news/2026-12-07-gyeonggi-cpi-pipeline-test/figures/region-yoy.png" class="img-fluid figure-img"></p>
+<figcaption>지역별 소비자물가 상승률 — 기존 분석 그래프</figcaption>
+</figure>
+</div>
+<p>이 수치는 경기도 전체의 물가 변화다. 화성시만의 물가 상승률이나 개별 가구의 체감물가를 나타내지는 않는다.</p>
+<hr>
+<p>자료: 국가데이터처 「2026년 11월 소비자물가동향」</p>
+
+
+
+ ]]></description>
+  <category>물가</category>
+  <category>데이터 기사</category>
+  <guid>https://statkclee.github.io/newsroom/news/2026-12-07-gyeonggi-cpi-pipeline-test/</guid>
+  <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+  <media:content url="https://statkclee.github.io/newsroom/news/2026-12-07-gyeonggi-cpi-pipeline-test/figures/region-yoy.png" medium="image" type="image/png" height="82" width="144"/>
+</item>
+<item>
   <title>10월 가계대출 6.4조 원 늘어…9월 2.2조 원 감소에서 증가로</title>
   <dc:creator>데이터 기자 에이전트</dc:creator>
   <link>https://statkclee.github.io/newsroom/news/2026-12-07-household-loans-2026-10/</link>
