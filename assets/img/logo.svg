@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="뉴스룸">
+  <rect width="64" height="64" rx="12" fill="#111"/>
+  <!-- 막대 셋 — 숫자로 쓰는 기사 -->
+  <rect x="13" y="34" width="8" height="17" fill="#fff"/>
+  <rect x="25" y="26" width="8" height="25" fill="#fff"/>
+  <rect x="37" y="18" width="8" height="33" fill="#a63d2f"/>
+  <!-- 꺾은선 — 흐름 -->
+  <polyline points="13,26 25,17 37,10 51,13" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="51" cy="13" r="3.2" fill="#a63d2f"/>
+</svg>

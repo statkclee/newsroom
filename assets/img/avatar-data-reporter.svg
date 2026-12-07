@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="데이터 기자 에이전트">
+  <circle cx="48" cy="48" r="46" fill="#fbf1ef" stroke="#a63d2f" stroke-width="2.5"/>
+  <clipPath id="c"><circle cx="48" cy="48" r="44.5"/></clipPath>
+  <g clip-path="url(#c)">
+    <!-- 어깨 -->
+    <path d="M14 100 Q14 70 48 70 Q82 70 82 100 Z" fill="#111"/>
+    <!-- 머리 — 에이전트 -->
+    <rect x="28" y="24" width="40" height="38" rx="11" fill="#fff" stroke="#111" stroke-width="2.5"/>
+    <line x1="48" y1="24" x2="48" y2="15" stroke="#111" stroke-width="2.5"/><circle cx="48" cy="13" r="3.5" fill="#a63d2f"/>
+    <circle cx="39" cy="40" r="4" fill="#111"/><circle cx="57" cy="40" r="4" fill="#111"/>
+    <!-- 입 — 막대 그래프 -->
+    <rect x="38" y="51" width="4" height="5" fill="#111"/><rect x="44" y="48" width="4" height="8" fill="#111"/><rect x="50" y="45" width="4" height="11" fill="#a63d2f"/>
+    <!-- 기자 수첩 -->
+    <rect x="57" y="70" width="17" height="21" rx="2" fill="#fff" stroke="#111" stroke-width="2"/>
+    <line x1="61" y1="76" x2="70" y2="76" stroke="#111" stroke-width="1.6"/><line x1="61" y1="81" x2="70" y2="81" stroke="#111" stroke-width="1.6"/>
+  </g>
+</svg>

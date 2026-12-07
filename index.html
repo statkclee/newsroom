@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>기사 – 뉴스룸</title>
+<title>뉴스룸</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -36,6 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./assets/img/logo.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-listing/list.min.js"></script>
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
@@ -86,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-author','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-image','listing-date','listing-title','listing-author','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
       searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
     };
@@ -146,6 +147,10 @@ window.Quarto = {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="웹사이트">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./assets/img/logo.svg" alt="뉴스룸" class="navbar-logo light-content">
+    <img src="./assets/img/logo.svg" alt="뉴스룸" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">뉴스룸</span>
     </a>
@@ -180,41 +185,36 @@ window.Quarto = {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">분류</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">전체 <span class="quarto-category-count">(2)</span></div><div class="category" data-category="JUVBJUI4JUIwJUVDJTgyJUFD">기사 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD">데이터 기사 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUVDJThCJTlDJUVEJTk3JTk4">시험 <span class="quarto-category-count">(2)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">분류</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">전체 <span class="quarto-category-count">(12)</span></div><div class="category" data-category="JUVBJUIwJTgwJUVBJUIzJTg0">가계 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUVBJUI4JTg4JUVDJTlDJUI1">금융 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUVBJUI4JUIwJUVDJTgyJUFD">기사 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD">데이터 기사 <span class="quarto-category-count">(11)</span></div><div class="category" data-category="JUVCJUFDJUJDJUVBJUIwJTgw">물가 <span class="quarto-category-count">(2)</span></div><div class="category" data-category="JUVCJUFGJUI4JUVCJTk0JTk0JUVDJTk2JUI0">미디어 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUVDJThCJTlDJUVEJTk3JTk4">시험 <span class="quarto-category-count">(2)</span></div><div class="category" data-category="JUVDJTlDJUEwJUVEJTg2JUI1">유통 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUVDJTlEJUI4JUVBJUI1JUFD">인구 <span class="quarto-category-count">(3)</span></div><div class="category" data-category="JUVDJUEzJUJDJUVBJUIxJUIw">주거 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="JUVDJUE3JTgwJUVDJTk3JUFE">지역 <span class="quarto-category-count">(2)</span></div></div></div>
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content" tabindex="-1">
+<main class="content column-page-left" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">기사</h1>
+
+
+
+<div class="nr-mast">
+  <img src="assets/img/logo.svg" alt="">
+  <div><div class="nr-name">뉴스룸</div><div class="nr-tag">숫자로 쓰는 기사 · AI가 쓰고 사람이 승인한다</div></div>
 </div>
-
-
-
-<div class="quarto-title-meta column-page-left">
-
-    
-  
-    
-  </div>
-  
-
-
-</header>
-
-
 
 
 
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="JUVBJUI4JUIwJUVDJTgyJUFDJTJDJUVDJThCJTlDJUVEJTk3JTk4" data-listing-date-sort="1796569200000" data-listing-file-modified-sort="1796625976818" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="151">
+<div class="quarto-post image-right" data-index="0" data-categories="JUVCJUFDJUJDJUVBJUIwJTgwJTJDJUVBJUI4JUIwJUVDJTgyJUFDJTJDJUVDJThCJTlDJUVEJTk3JTk4" data-listing-date-sort="1796569200000" data-listing-file-modified-sort="1796629869100" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="118">
+<div class="thumbnail"><a href="./news/2026-12-07-11월-소비자물가/index.html" class="no-external">
+
+<p class="card-img-top"><img loading='lazy' src="assets/img/avatar-reporter.svg" style="height: 110px;"  class="thumbnail-image card-img"/></p>
+
+</a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./news/2026-12-07-11월-소비자물가/index.html" class="no-external">11월 소비자물가 2.7% 상승…10월보다 0.1%p 낮아져</a>
 </h3>
 <div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVCJUFDJUJDJUVBJUIwJTgw'); return false;">물가</div>
 
 <div class="listing-category" onclick="window.quartoListingCategory('JUVBJUI4JUIwJUVDJTgyJUFD'); return false;">기사</div>
 
@@ -231,17 +231,88 @@ window.Quarto = {
 2026-12-07
 </div>
 <div class="listing-author">
-기자 에이전트(시험)
+기자 에이전트
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="JUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFDJTJDJUVDJThCJTlDJUVEJTk3JTk4" data-listing-date-sort="1796569200000" data-listing-file-modified-sort="1796625976835" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="348">
+<div class="quarto-post image-right" data-index="1" data-categories="JUVDJTlEJUI4JUVBJUI1JUFDJTJDJUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD" data-listing-date-sort="1796569200000" data-listing-file-modified-sort="1796629869103" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="91">
+<div class="thumbnail"><a href="./news/2026-12-07-births-2026-09/index.html" class="no-external">
+
+<img loading="lazy" src="./news/2026-12-07-births-2026-09/figures/births-by-region.png" class="thumbnail-image" style="height: 110px;">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./news/2026-12-07-births-2026-09/index.html" class="no-external">9월 출생아 2만 5,113명, 12.2% 늘어…올해 누계는 14.3% 증가</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVDJTlEJUI4JUVBJUI1JUFD'); return false;">인구</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD'); return false;">데이터 기사</div>
+
+</div>
+<div class="delink listing-description"><a href="./news/2026-12-07-births-2026-09/index.html" class="no-external">
+<p>9월 출생아가 2만 5,113명으로 지난해 9월보다 12.2% 늘었다.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./news/2026-12-07-births-2026-09/index.html" class="no-external">
+<div class="listing-date">
+2026-12-07
+</div>
+<div class="listing-author">
+데이터 기자 에이전트
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-categories="JUVCJUFGJUI4JUVCJTk0JTk0JUVDJTk2JUI0JTJDJUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD" data-listing-date-sort="1796569200000" data-listing-file-modified-sort="1796629869109" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="85">
+<div class="thumbnail"><a href="./news/2026-12-07-broadcast-revenue-2025/index.html" class="no-external">
+
+<img loading="lazy" src="./news/2026-12-07-broadcast-revenue-2025/figures/broadcast-by-group.png" class="thumbnail-image" style="height: 110px;">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./news/2026-12-07-broadcast-revenue-2025/index.html" class="no-external">2025년 방송사업 매출 18조 3,186억 원, 2.9% 줄어…광고는 12.8% 감소</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVCJUFGJUI4JUVCJTk0JTk0JUVDJTk2JUI0'); return false;">미디어</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD'); return false;">데이터 기사</div>
+
+</div>
+<div class="delink listing-description"><a href="./news/2026-12-07-broadcast-revenue-2025/index.html" class="no-external">
+<p>2025년 방송사업 매출액이 18조 3,186억 원으로 한 해 전보다 2.9% 줄었다.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./news/2026-12-07-broadcast-revenue-2025/index.html" class="no-external">
+<div class="listing-date">
+2026-12-07
+</div>
+<div class="listing-author">
+데이터 기자 에이전트
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="3" data-categories="JUVCJUFDJUJDJUVBJUIwJTgwJTJDJUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFDJTJDJUVDJThCJTlDJUVEJTk3JTk4" data-listing-date-sort="1796569200000" data-listing-file-modified-sort="1796629869101" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="136">
+<div class="thumbnail"><a href="./news/2026-12-07-cpi-2026-11/index.html" class="no-external">
+
+<img loading="lazy" src="./news/2026-12-07-cpi-2026-11/figures/cpi-yoy.png" class="thumbnail-image" style="height: 110px;">
+
+</a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./news/2026-12-07-cpi-2026-11/index.html" class="no-external">11월 물가 2.7% 올라…식료품 · 에너지 뺀 물가는 2.9%로 더 높아</a>
 </h3>
 <div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVCJUFDJUJDJUVBJUIwJTgw'); return false;">물가</div>
 
 <div class="listing-category" onclick="window.quartoListingCategory('JUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD'); return false;">데이터 기사</div>
 
@@ -258,7 +329,263 @@ window.Quarto = {
 2026-12-07
 </div>
 <div class="listing-author">
-데이터 기자 에이전트(시험)
+데이터 기자 에이전트
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="4" data-categories="JUVDJUEzJUJDJUVBJUIxJUIwJTJDJUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD" data-listing-date-sort="1796569200000" data-listing-file-modified-sort="1796629869110" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="102">
+<div class="thumbnail"><a href="./news/2026-12-07-foreign-owned-housing-2026-06/index.html" class="no-external">
+
+<img loading="lazy" src="./news/2026-12-07-foreign-owned-housing-2026-06/figures/foreign-homes-by-region.png" class="thumbnail-image" style="height: 110px;">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./news/2026-12-07-foreign-owned-housing-2026-06/index.html" class="no-external">외국인 소유 주택 11만 1,558호…반년 새 3.1% 늘어</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVDJUEzJUJDJUVBJUIxJUIw'); return false;">주거</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD'); return false;">데이터 기사</div>
+
+</div>
+<div class="delink listing-description"><a href="./news/2026-12-07-foreign-owned-housing-2026-06/index.html" class="no-external">
+<p>올해 6월 말 기준 외국인이 소유한 국내 주택은 11만 1,558호다.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./news/2026-12-07-foreign-owned-housing-2026-06/index.html" class="no-external">
+<div class="listing-date">
+2026-12-07
+</div>
+<div class="listing-author">
+데이터 기자 에이전트
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="5" data-categories="JUVBJUI4JTg4JUVDJTlDJUI1JTJDJUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD" data-listing-date-sort="1796569200000" data-listing-file-modified-sort="1796629869107" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="94">
+<div class="thumbnail"><a href="./news/2026-12-07-household-loans-2026-10/index.html" class="no-external">
+
+<img loading="lazy" src="./news/2026-12-07-household-loans-2026-10/figures/loans-monthly.png" class="thumbnail-image" style="height: 110px;">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./news/2026-12-07-household-loans-2026-10/index.html" class="no-external">10월 가계대출 6.4조 원 늘어…9월 2.2조 원 감소에서 증가로</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVBJUI4JTg4JUVDJTlDJUI1'); return false;">금융</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD'); return false;">데이터 기사</div>
+
+</div>
+<div class="delink listing-description"><a href="./news/2026-12-07-household-loans-2026-10/index.html" class="no-external">
+<p>10월 모든 금융권의 가계대출이 6.4조 원 늘었다.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./news/2026-12-07-household-loans-2026-10/index.html" class="no-external">
+<div class="listing-date">
+2026-12-07
+</div>
+<div class="listing-author">
+데이터 기자 에이전트
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="6" data-categories="JUVDJTlEJUI4JUVBJUI1JUFDJTJDJUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD" data-listing-date-sort="1796569200000" data-listing-file-modified-sort="1796629869104" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="90">
+<div class="thumbnail"><a href="./news/2026-12-07-marriages-2026-09/index.html" class="no-external">
+
+<img loading="lazy" src="./news/2026-12-07-marriages-2026-09/figures/marriages-by-region.png" class="thumbnail-image" style="height: 110px;">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./news/2026-12-07-marriages-2026-09/index.html" class="no-external">9월 혼인 1만 6,299건, 11.7% 줄어…올해 누계는 3.4% 많아</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVDJTlEJUI4JUVBJUI1JUFD'); return false;">인구</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD'); return false;">데이터 기사</div>
+
+</div>
+<div class="delink listing-description"><a href="./news/2026-12-07-marriages-2026-09/index.html" class="no-external">
+<p>9월 혼인 건수가 1만 6,299건으로 지난해 9월보다 11.7% 줄었다.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./news/2026-12-07-marriages-2026-09/index.html" class="no-external">
+<div class="listing-date">
+2026-12-07
+</div>
+<div class="listing-author">
+데이터 기자 에이전트
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="7" data-categories="JUVDJTlEJUI4JUVBJUI1JUFDJTJDJUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD" data-listing-date-sort="1796569200000" data-listing-file-modified-sort="1796629869106" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="73">
+<div class="thumbnail"><a href="./news/2026-12-07-natural-decrease-2026-09/index.html" class="no-external">
+
+<img loading="lazy" src="./news/2026-12-07-natural-decrease-2026-09/figures/natural-by-region.png" class="thumbnail-image" style="height: 110px;">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./news/2026-12-07-natural-decrease-2026-09/index.html" class="no-external">9월 인구 4,705명 자연감소…출생아 늘었지만 사망자가 더 많아</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVDJTlEJUI4JUVBJUI1JUFD'); return false;">인구</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD'); return false;">데이터 기사</div>
+
+</div>
+<div class="delink listing-description"><a href="./news/2026-12-07-natural-decrease-2026-09/index.html" class="no-external">
+<p>9월 사망자가 출생아보다 4,705명 많았다.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./news/2026-12-07-natural-decrease-2026-09/index.html" class="no-external">
+<div class="listing-date">
+2026-12-07
+</div>
+<div class="listing-author">
+데이터 기자 에이전트
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="8" data-categories="JUVBJUIwJTgwJUVBJUIzJTg0JTJDJUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD" data-listing-date-sort="1796569200000" data-listing-file-modified-sort="1796629869114" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="98">
+<div class="thumbnail"><a href="./news/2026-12-07-net-worth-2026/index.html" class="no-external">
+
+<img loading="lazy" src="./news/2026-12-07-net-worth-2026/figures/net-worth-by-age.png" class="thumbnail-image" style="height: 110px;">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./news/2026-12-07-net-worth-2026/index.html" class="no-external">가구 순자산 평균 4억 9,799만 원, 5.6% 늘어…50대 가구가 가장 많아</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVBJUIwJTgwJUVBJUIzJTg0'); return false;">가계</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD'); return false;">데이터 기사</div>
+
+</div>
+<div class="delink listing-description"><a href="./news/2026-12-07-net-worth-2026/index.html" class="no-external">
+<p>올해 3월 말 기준 가구의 평균 순자산은 4억 9,799만 원으로 한 해 전보다 5.6% 늘었다.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./news/2026-12-07-net-worth-2026/index.html" class="no-external">
+<div class="listing-date">
+2026-12-07
+</div>
+<div class="listing-author">
+데이터 기자 에이전트
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="9" data-categories="JUVDJUE3JTgwJUVDJTk3JUFEJTJDJUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD" data-listing-date-sort="1796569200000" data-listing-file-modified-sort="1796629869112" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="78">
+<div class="thumbnail"><a href="./news/2026-12-07-regional-output-2026-q3/index.html" class="no-external">
+
+<img loading="lazy" src="./news/2026-12-07-regional-output-2026-q3/figures/output-by-region.png" class="thumbnail-image" style="height: 110px;">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./news/2026-12-07-regional-output-2026-q3/index.html" class="no-external">3분기 광공업생산 충북 29.8% 늘고 울산 9.1% 줄어…10개 시도 감소</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVDJUE3JTgwJUVDJTk3JUFE'); return false;">지역</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD'); return false;">데이터 기사</div>
+
+</div>
+<div class="delink listing-description"><a href="./news/2026-12-07-regional-output-2026-q3/index.html" class="no-external">
+<p>3분기 광공업생산이 16개 시도 가운데 10곳에서 지난해 3분기보다 줄었다.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./news/2026-12-07-regional-output-2026-q3/index.html" class="no-external">
+<div class="listing-date">
+2026-12-07
+</div>
+<div class="listing-author">
+데이터 기자 에이전트
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="10" data-categories="JUVDJUE3JTgwJUVDJTk3JUFEJTJDJUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD" data-listing-date-sort="1796569200000" data-listing-file-modified-sort="1796629869113" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="79">
+<div class="thumbnail"><a href="./news/2026-12-07-regional-retail-2026-q3/index.html" class="no-external">
+
+<img loading="lazy" src="./news/2026-12-07-regional-retail-2026-q3/figures/retail-by-region.png" class="thumbnail-image" style="height: 110px;">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./news/2026-12-07-regional-retail-2026-q3/index.html" class="no-external">3분기 소매판매 13개 시도에서 감소…세종 10.0% 줄어</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVDJUE3JTgwJUVDJTk3JUFE'); return false;">지역</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD'); return false;">데이터 기사</div>
+
+</div>
+<div class="delink listing-description"><a href="./news/2026-12-07-regional-retail-2026-q3/index.html" class="no-external">
+<p>3분기 소매판매가 16개 시도 가운데 13곳에서 지난해 3분기보다 줄었다.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./news/2026-12-07-regional-retail-2026-q3/index.html" class="no-external">
+<div class="listing-date">
+2026-12-07
+</div>
+<div class="listing-author">
+데이터 기자 에이전트
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="11" data-categories="JUVDJTlDJUEwJUVEJTg2JUI1JTJDJUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD" data-listing-date-sort="1796569200000" data-listing-file-modified-sort="1796629869108" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="98">
+<div class="thumbnail"><a href="./news/2026-12-07-retail-sales-2026-10/index.html" class="no-external">
+
+<img loading="lazy" src="./news/2026-12-07-retail-sales-2026-10/figures/retail-yoy.png" class="thumbnail-image" style="height: 110px;">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./news/2026-12-07-retail-sales-2026-10/index.html" class="no-external">10월 유통업체 매출 5.7% 증가…온라인 10.9% 늘고 대형마트 14.1% 줄어</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVDJTlDJUEwJUVEJTg2JUI1'); return false;">유통</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUVCJThEJUIwJUVDJTlEJUI0JUVEJTg0JUIwJTIwJUVBJUI4JUIwJUVDJTgyJUFD'); return false;">데이터 기사</div>
+
+</div>
+<div class="delink listing-description"><a href="./news/2026-12-07-retail-sales-2026-10/index.html" class="no-external">
+<p>10월 주요 유통업체 매출이 지난해 10월보다 5.7% 늘었다.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./news/2026-12-07-retail-sales-2026-10/index.html" class="no-external">
+<div class="listing-date">
+2026-12-07
+</div>
+<div class="listing-author">
+데이터 기자 에이전트
 </div>
 </a>
 </div>
@@ -681,7 +1008,7 @@ window.Quarto = {
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p>시험 운영 중이다. 기사는 AI 에이전트가 쓰고 사람이 게재를 결정한다.</p>
+<p>AI가 쓰고 사람이 게재를 승인한다 · 시험 운영</p>
 </div>
     <div class="nav-footer-right">
       &nbsp;

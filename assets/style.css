@@ -13,3 +13,21 @@ main p { line-height: 1.85; }
 main img { max-width: 100%; }
 code { color: #111; background: #f6f6f6; }
 .nav-footer { color: #666; border-top: 1px solid #cfcfcf; }
+
+/* 얼굴 — 로고 · 제호 · 기자 아바타 · 숫자 띠 */
+.navbar-brand img { height: 26px; border-radius: 6px; }
+.nr-mast { display: flex; align-items: center; gap: 14px; padding: 6px 0 18px; margin-bottom: 14px; border-bottom: 2px solid #111; }
+.nr-mast img { width: 54px; height: 54px; }
+.nr-name { font-size: 1.9rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
+.nr-tag { color: #666; font-size: .92rem; margin-top: 4px; }
+.nr-by { display: flex; align-items: center; gap: 12px; color: #666; font-size: .9rem; line-height: 1.5; margin: 0 0 18px; }
+.nr-by img { width: 46px; height: 46px; border-radius: 50%; border: 1px solid #cfcfcf; }
+.nr-by b { color: #111; }
+.nr-nums { display: flex; flex-wrap: wrap; gap: 0; border-top: 2px solid #111; border-bottom: 1px solid #cfcfcf; margin: 0 0 22px; }
+.nr-nums > div { flex: 1 1 160px; padding: 12px 14px 12px 0; }
+.nr-nums .v { font-size: 1.7rem; font-weight: 800; color: #a63d2f; letter-spacing: -0.02em; line-height: 1.15; }
+.nr-nums .k { color: #666; font-size: .84rem; margin-top: 3px; }
+.nr-staff > div { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-bottom: 1px solid #cfcfcf; }
+.nr-staff img { width: 64px; height: 64px; border-radius: 50%; border: 1px solid #cfcfcf; }
+div.quarto-post .thumbnail img { border: 1px solid #cfcfcf; object-fit: contain !important; background: #fff; }
+.quarto-title-meta { display: none !important; }      /* 기자 줄은 본문 머리의 아바타 줄이 대신한다 */
